@@ -21,9 +21,16 @@ cf)
 #include <stdio.h>
 int main()
 {
-  char arr[3] = { 10,20,30 };
-  double darr[4] = { 10.1,20.2,30.3,40.4 };
-  char* pc = &arr[0];
-  double* pd = &darr[0];
-
+  char arr[3] = { 10,20,30 }; //크기가 3인 char형 배열 선언-> 10,20,30 초기화 
+  double darr[4] = { 10.1,20.2,30.3,40.4 }; //크기가 4인 double형 배열 선언-> 실수 값 초기화 
+  char* pc = &arr[0]; // arr 배열의 첫 번째 요소 주소-> pc라는 char* 포인터에 저장
+  double* pd = &darr[0]; //darr배열의 첫 번째 요소 주소를 pd라는 double* 포인터에 저장
 }
+```
+
+cf) 
+- char 형은 1바이트의 크기의 정수형=> 각각의 값은 정수이지만, char타입으로 저장 
+- double 형은 8바이트의 크기의 실수형
+
+
+### 코드 3
